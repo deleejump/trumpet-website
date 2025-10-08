@@ -1,0 +1,98 @@
+/*RESET*/
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url(../images/music_note_pattern.jpg);
+  background-repeat: repeat;
+}
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+/*END OF RESET*/
+
+header, nav, article h4, h3, article p, footer {
+    text-align: center;
+}
+
+article {
+    background-color: rgb(177, 177, 177);
+
+    padding:.6rem;
+    margin:0 auto;
+    max-width: 1000px;
+}
+
+ul, dl {
+    background-color: rgb(255, 255, 255);
+
+    margin: 0 auto;
+    padding:.5rem 1rem .5rem 1rem;
+}
+
+article article, ul {
+    max-width: 950px;
+}
+
+body {
+    background-image: url(../images/music_note_pattern.jpg);
+    background-repeat: repeat;
+}
+
+@keyframes trumpetRotate {
+  0% {transform: rotate(0deg);}
+
+  25% {transform: rotate(90deg);}
+
+  50% {transform: rotate(180deg);}
+
+  75% {transform: rotate(270deg);}
+
+  100% {transform: rotate(360deg);}
+}
+
+img{
+  padding: 8rem;
+  margin:auto;
+  width: 500px;
+  display: block;
+
+  animation-name:trumpetRotate;
+  animation-delay: 0s;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+
+
+
+/*MAIN THINGS*/
+
+header, nav, main, footer {
+    max-width: 1200px;
+    margin:0 auto;
+    padding:0;
+}
+
+/*header*/
+
+header {
+    background-color: rgb(136, 136, 136);
+}
+
+/*navigation*/
+
+nav {
+    background-color: rgb(177, 177, 177);
+}
+
+/*main*/
+
+main {
+    background-color: white;
+}
+
+/*footer*/
+
+footer {
+    background-color: rgb(136, 136, 136);
+}
